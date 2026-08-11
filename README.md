@@ -41,6 +41,12 @@ Aprendendo: MySQL, Python, Js, C++.
 
 <br/>
 
+### 📈 Minha Atividade no Código
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dgphaney-dev&bg_color=0D1117&color=58a6ff&line=58a6ff&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de Atividades do Douglas" width="100%" />
+</div>
+
 ### 🚀 Projetos em destaque
 
 <table>
