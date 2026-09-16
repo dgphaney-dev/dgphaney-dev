@@ -4,16 +4,15 @@
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=700&lines=Estudando+Python%2C+JS+e+MySQL;Construindo+projetos+full-stack;Aprendendo+AWS+%26+IA;Sempre+evoluindo+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=2DD4BF&center=true&vCenter=true&width=700&lines=Estudando+Python%2C+JS+e+MySQL;Construindo+projetos+full-stack;Aprendendo+C%2B%2B+%26+Flask;Sempre+evoluindo+%F0%9F%9A%80" alt="Typing SVG" />
 
 <br/><br/>
 
-<a href="www.linkedin.com/in/douglasphaney" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/douglasphaney" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://www.instagram.com/dg_meia1?igsh=Y3I3ZW8xeTZ2dTl2" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
 <a href="mailto:douglasphalbuquerque@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
-
 
 <br/>
 
@@ -26,7 +25,7 @@ Nome: Douglas Phaney
 Localizacao: Brasília, Brasil
 Formacao: Análise e Desenvolvimento de Sistemas
 Foco atual: Python como linguagem principal
-Aprendendo: MySQL, Python, Js, C++.
+Aprendendo: MySQL, Python, JS, C++, Flask
 ```
 
 <br/>
@@ -35,7 +34,9 @@ Aprendendo: MySQL, Python, Js, C++.
 
 ### 🛠️ Linguagens & Tecnologias
 
-<img src="https://skillicons.dev/icons?i=html,css,js,py,mysql,&theme=dark" />
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=html,css,js,py,mysql,cpp,flask,git,github,vscode&theme=dark" />
+</a>
 
 </div>
 
@@ -44,20 +45,29 @@ Aprendendo: MySQL, Python, Js, C++.
 ### 📈 Minha Atividade no Código
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=dgphaney-dev&bg_color=0D1117&color=58a6ff&line=58a6ff&point=FFFFFF&area=true&hide_border=true" alt="Gráfico de Atividades do Douglas" width="100%" />
+  <img src="https://ghchart.rshah.org/2DD4BF/dgphaney-dev" alt="Gráfico de Atividades do Douglas" width="100%" />
 </div>
+
+<br/>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=dgphaney-dev&theme=tokyonight&hide_border=true&background=0D1117&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF" alt="Sequência de Commits" />
+</div>
+
+<br/>
 
 ### 🚀 Projetos em destaque
 
 <table>
   <tr>
-    <td width="50%" valign="top">
+    <td width="100%" valign="top">
       <h4>💈 Sistema de Barbearia</h4>
       <p>Sistema de agendamento com área do cliente (cadastro, login, recuperação de senha) e área do barbeiro (lista de agendamentos).</p>
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/>
       <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white"/>
       <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/>
     </td>
+  </tr>
 </table>
 
 <br/>
