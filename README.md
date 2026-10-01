@@ -40,21 +40,6 @@ Aprendendo: MySQL, Python, JS, C++, Flask
 
 </div>
 
-<br/>
-
-### 📈 Minha Atividade no Código
-
-<div align="center">
-  <img src="https://ghchart.rshah.org/2DD4BF/dgphaney-dev" alt="Gráfico de Atividades do Douglas" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=dgphaney-dev&theme=tokyonight&hide_border=true&background=0D1117&ring=2DD4BF&fire=2DD4BF&currStreakLabel=2DD4BF" alt="Sequência de Commits" />
-</div>
-
-<br/>
 
 ### 🚀 Projetos em destaque
 
