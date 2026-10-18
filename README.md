@@ -35,7 +35,7 @@ Aprendendo: MySQL, Python, JS, C++, Flask
 ### 🛠️ Linguagens & Tecnologias
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,py,mysql,cpp,flask,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,py,mysql,cpp,flask,aws,git,github,vscode&theme=dark" />
 </a>
 
 </div>
