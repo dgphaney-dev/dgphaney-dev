@@ -25,7 +25,7 @@ Nome: Douglas Phaney
 Localizacao: Brasília, Brasil
 Formacao: Análise e Desenvolvimento de Sistemas
 Foco atual: Python como linguagem principal
-Aprendendo: MySQL, Python, JS, C++, Flask
+Aprendendo: MySQL, Python, JS, Flask
 ```
 
 <br/>
@@ -35,7 +35,7 @@ Aprendendo: MySQL, Python, JS, C++, Flask
 ### 🛠️ Linguagens & Tecnologias
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=html,css,js,py,mysql,cpp,flask,aws,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,py,mysql,react,cpp,flask,aws,git,github,vscode&theme=dark" />
 </a>
 
 </div>
