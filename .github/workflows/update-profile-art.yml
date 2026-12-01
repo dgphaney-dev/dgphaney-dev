@@ -1,0 +1,54 @@
+name: Update profile art
+
+on:
+  schedule:
+    - cron: "17 6 * * *" # ~06:17 UTC daily
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  update-art:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Prep portrait if missing
+        if: hashFiles('source-prepped.png') == ''
+        run: |
+          pip install "rembg[cpu]" opencv-python-headless numpy pillow
+          python scripts/prep_photo.py
+          python scripts/make_ascii_svg.py
+
+      - name: Refresh ASCII if source-prepped changed
+        if: hashFiles('source-prepped.png') != '' && hashFiles('avi-ascii.svg') == ''
+        run: |
+          pip install pillow
+          python scripts/make_ascii_svg.py
+
+      - name: Fetch contributions and render heatmap
+        run: |
+          python scripts/fetch_contributions.py
+          python scripts/render_heatmap_svg.py
+          python scripts/make_info_card.py
+        env:
+          GH_USERNAME: ${{ github.repository_owner }}
+
+      - name: Commit updated profile art
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/contributions.json contrib-heatmap.svg info-card.svg
+          if [ -f source-prepped.png ]; then git add source-prepped.png; fi
+          if [ -f avi-ascii.svg ]; then git add avi-ascii.svg; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh profile art [skip ci]"
+            git push
+          fi
